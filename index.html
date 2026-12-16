@@ -3,9 +3,9 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Portfolio and writing by Your Name.">
-  <meta name="theme-color" content="#0b0e13">
-  <title>Your Name — Designer & Developer</title>
+  <meta name="description" content="The portfolio and writing of Your Name.">
+  <meta name="theme-color" content="#101c2b">
+  <title>Your Name — Portfolio</title>
   <link rel="stylesheet" href="styles.css">
   <script src="script.js" defer></script>
 </head>
@@ -14,193 +14,53 @@
 
   <header class="site-header">
     <div class="container header-inner">
-      <a class="logo" href="#top" aria-label="Your Name, home">
+      <a class="logo" href="index.html" aria-label="Your Name, home">
         Y<span>.</span>
       </a>
 
-      <nav aria-label="Main navigation">
-        <a href="#projects">Work</a>
-        <a href="#about">About</a>
-        <a href="#writing">Writing</a>
-        <a class="nav-contact" href="#contact">Get in touch <span aria-hidden="true">↗</span></a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="work.html">Work</a>
+        <a href="about.html">About</a>
+        <a href="writing.html">Writing</a>
+        <a class="nav-contact" href="mailto:hello@example.com">
+          Get in touch <span aria-hidden="true">↗</span>
+        </a>
       </nav>
     </div>
   </header>
 
-  <main id="main">
-    <section class="hero section" id="top">
-      <div class="container hero-grid">
-        <div>
-          <p class="eyebrow"><span class="status-dot"></span> Available for select projects</p>
-          <h1>Thoughtful digital experiences, <em>beautifully made.</em></h1>
-          <p class="hero-copy">
-            I’m Your Name, a designer and developer creating useful,
-            considered work for the web.
-          </p>
-          <div class="hero-actions">
-            <a class="button button-primary" href="#projects">Explore my work <span aria-hidden="true">↘</span></a>
-            <a class="button button-text" href="#about">More about me <span aria-hidden="true">→</span></a>
-          </div>
-        </div>
+  <main id="main" class="home-main">
+    <div class="container">
+      <div class="hero">
+        <p class="eyebrow">
+          <span class="status-dot" aria-hidden="true"></span>
+          Designer &amp; developer
+        </p>
 
-        <div class="hero-art" aria-hidden="true">
-          <div class="art-orbit orbit-one"></div>
-          <div class="art-orbit orbit-two"></div>
-          <div class="art-center"></div>
-          <span class="art-label">DESIGN / CODE / IDEAS</span>
-        </div>
-      </div>
+        <h1>
+          Thoughtful work.<br>
+          <span>Made for people.</span>
+        </h1>
 
-      <div class="container hero-bottom">
-        <span>Independent creative practice</span>
-        <span>Scroll to explore ↓</span>
-      </div>
-    </section>
+        <p class="hero-intro">
+          I’m Your Name. I create considered digital experiences
+          that bring ideas to life.
+        </p>
 
-    <section class="section" id="projects">
-      <div class="container">
-        <div class="section-heading">
-          <div>
-            <p class="eyebrow">01 / Selected work</p>
-            <h2>Projects with purpose.</h2>
-          </div>
-          <p>A selection of ideas brought to life, from first sketch to final detail.</p>
-        </div>
-
-        <div class="project-grid">
-          <article class="project-card">
-            <a class="project-visual visual-one" href="https://example.com" aria-label="View Northstar project">
-              <span class="visual-word">north<span>star.</span></span>
-              <span class="visual-arrow" aria-hidden="true">↗</span>
-            </a>
-            <div class="project-info">
-              <div>
-                <h3>Northstar</h3>
-                <p>A clearer direction for a growing brand.</p>
-              </div>
-              <span class="project-type">Brand / Web</span>
-            </div>
-          </article>
-
-          <article class="project-card">
-            <a class="project-visual visual-two" href="https://example.com" aria-label="View Form & Field project">
-              <span class="visual-word visual-serif">Form<br>&amp; Field</span>
-              <span class="visual-arrow" aria-hidden="true">↗</span>
-            </a>
-            <div class="project-info">
-              <div>
-                <h3>Form &amp; Field</h3>
-                <p>An editorial home for a creative studio.</p>
-              </div>
-              <span class="project-type">Design / Development</span>
-            </div>
-          </article>
-
-          <article class="project-card">
-            <a class="project-visual visual-three" href="https://example.com" aria-label="View Orbit project">
-              <span class="orbit-symbol" aria-hidden="true">◒</span>
-              <span class="visual-word">orbit</span>
-              <span class="visual-arrow" aria-hidden="true">↗</span>
-            </a>
-            <div class="project-info">
-              <div>
-                <h3>Orbit</h3>
-                <p>A simple interface for complex ideas.</p>
-              </div>
-              <span class="project-type">Product / UI</span>
-            </div>
-          </article>
+        <div class="hero-actions">
+          <a class="button button-primary" href="work.html">
+            Explore my work <span aria-hidden="true">↗</span>
+          </a>
+          <a class="text-link" href="about.html">A little about me →</a>
         </div>
       </div>
-    </section>
-
-    <section class="section about-section" id="about">
-      <div class="container about-grid">
-        <div>
-          <p class="eyebrow">02 / About</p>
-          <h2>Good work starts with curiosity.</h2>
-        </div>
-        <div class="about-copy">
-          <p class="about-lead">
-            I believe the best digital experiences feel simple, work beautifully,
-            and leave a lasting impression.
-          </p>
-          <p>
-            I’m Your Name, a designer and developer based in Your City. I partner
-            with people and teams to turn ambitious ideas into thoughtful,
-            accessible websites and products.
-          </p>
-          <p>
-            My approach combines a love of visual detail with a practical focus
-            on the people using what we build.
-          </p>
-          <ul class="skill-list" aria-label="Areas of focus">
-            <li>Web design</li>
-            <li>Front-end development</li>
-            <li>Brand identity</li>
-            <li>Creative direction</li>
-          </ul>
-        </div>
-      </div>
-    </section>
-
-    <section class="section" id="writing">
-      <div class="container">
-        <div class="section-heading">
-          <div>
-            <p class="eyebrow">03 / Writing</p>
-            <h2>Notes from the process.</h2>
-          </div>
-          <p>Occasional thoughts on design, building, and making things better.</p>
-        </div>
-
-        <div class="post-filters" aria-label="Filter articles">
-          <button class="filter-button active" type="button" data-filter="all" aria-pressed="true">All</button>
-          <button class="filter-button" type="button" data-filter="design" aria-pressed="false">Design</button>
-          <button class="filter-button" type="button" data-filter="development" aria-pressed="false">Development</button>
-        </div>
-
-        <div class="post-list">
-          <article class="post" data-category="design">
-            <div class="post-meta"><span>Design</span><time datetime="2026-01-15">Jan 15, 2026</time></div>
-            <h3><a href="posts/designing-with-intention.html">Designing with intention <span aria-hidden="true">↗</span></a></h3>
-            <p>Why starting with the right questions can lead to better work.</p>
-          </article>
-
-          <article class="post" data-category="development">
-            <div class="post-meta"><span>Development</span><time datetime="2025-11-03">Nov 3, 2025</time></div>
-            <h3><a href="posts/a-simpler-web.html">A case for a simpler web <span aria-hidden="true">↗</span></a></h3>
-            <p>Thoughts on making websites that are fast, resilient, and easy to use.</p>
-          </article>
-
-          <article class="post" data-category="design">
-            <div class="post-meta"><span>Design</span><time datetime="2025-09-12">Sep 12, 2025</time></div>
-            <h3><a href="posts/space-to-think.html">Making space to think <span aria-hidden="true">↗</span></a></h3>
-            <p>On creating room for experimentation in a busy process.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="section contact-section" id="contact">
-      <div class="container contact-inner">
-        <div>
-          <p class="eyebrow">04 / Get in touch</p>
-          <h2>Have something<br><em>in mind?</em></h2>
-          <p>Let’s make something thoughtful together.</p>
-        </div>
-        <a class="contact-link" href="mailto:hello@example.com">
-          hello@example.com <span aria-hidden="true">↗</span>
-        </a>
-      </div>
-    </section>
+    </div>
   </main>
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <span>© <span id="year">2026</span> Your Name</span>
-      <span>Designed &amp; built with care.</span>
-      <a href="#top">Back to top ↑</a>
+      <span>© <span data-year>2026</span> Your Name</span>
+      <a href="mailto:hello@example.com">hello@example.com</a>
     </div>
   </footer>
 </body>
