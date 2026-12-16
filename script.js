@@ -15,8 +15,7 @@ filterButtons.forEach((button) => {
 
     posts.forEach((post) => {
       const matches =
-        selectedFilter === "all" ||
-        post.dataset.category === selectedFilter;
+        selectedFilter === "all" || post.dataset.category === selectedFilter;
 
       post.hidden = !matches;
 
