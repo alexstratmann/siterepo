@@ -1,13 +1,13 @@
 :root {
-  color-scheme: dark;
+  color-scheme: light;
 
-  --bg: #101c2b;
-  --surface: #182a3b;
-  --text: #eef5fa;
-  --muted: #a9bbc9;
-  --accent: #8ce0dd;
-  --accent-hover: #b7f1ee;
-  --border: rgba(206, 229, 241, 0.16);
+  --bg: #f5f2e9;
+  --surface: #e8efed;
+  --text: #263e50;
+  --muted: #405a70;
+  --accent: #405a70;
+  --accent-hover: #2f4659;
+  --border: rgba(64, 90, 112, 0.22);
   --container: 1200px;
 }
 
@@ -159,7 +159,7 @@ h2 {
   flex-shrink: 0;
   border-radius: 50%;
   background: var(--accent);
-  box-shadow: 0 0 14px rgba(140, 224, 221, 0.6);
+  box-shadow: 0 0 14px rgba(64, 90, 112, 0.3);
 }
 
 /* Home */
@@ -282,18 +282,18 @@ h2 {
 }
 
 .visual-one {
-  background: #b9d5dc;
-  color: #183c4a;
+  background: #a9c9d6;
+  color: #263e50;
 }
 
 .visual-two {
-  background: #c4cde3;
-  color: #303e60;
+  background: #c8c1d9;
+  color: #263e50;
 }
 
 .visual-three {
-  background: #a7c9cc;
-  color: #1b454b;
+  background: #b8c9b0;
+  color: #263e50;
 }
 
 .project-info {
@@ -505,6 +505,8 @@ h2 {
 .footer-inner a:hover {
   color: var(--accent);
 }
+
+/* Responsive layout */
 
 @media (max-width: 700px) {
   .container {
