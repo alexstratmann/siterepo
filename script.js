@@ -1,9 +1,11 @@
 const filterButtons = document.querySelectorAll(".filter-button");
 const posts = document.querySelectorAll(".post");
+const emptyMessage = document.querySelector(".empty-message");
 
 filterButtons.forEach((button) => {
   button.addEventListener("click", () => {
     const selectedFilter = button.dataset.filter;
+    let visiblePosts = 0;
 
     filterButtons.forEach((item) => {
       const isActive = item === button;
@@ -12,15 +14,23 @@ filterButtons.forEach((button) => {
     });
 
     posts.forEach((post) => {
-      post.hidden =
-        selectedFilter !== "all" &&
-        post.dataset.category !== selectedFilter;
+      const matches =
+        selectedFilter === "all" ||
+        post.dataset.category === selectedFilter;
+
+      post.hidden = !matches;
+
+      if (matches) {
+        visiblePosts += 1;
+      }
     });
+
+    if (emptyMessage) {
+      emptyMessage.hidden = visiblePosts !== 0;
+    }
   });
 });
 
-const year = document.querySelector("#year");
-
-if (year) {
-  year.textContent = new Date().getFullYear();
-}
+document.querySelectorAll("[data-year]").forEach((element) => {
+  element.textContent = new Date().getFullYear();
+});
