@@ -1,5 +1,31 @@
+# OpenAI training crawler
 User-agent: GPTBot
 Disallow: /
 
+# Anthropic training crawler
+User-agent: ClaudeBot
+Disallow: /
+
+# Common Crawl's public web archive
+User-agent: CCBot
+Disallow: /
+
+# Meta crawler used for AI and indexing
+User-agent: Meta-ExternalAgent
+Disallow: /
+
+# Amazon crawler used for products and AI
+User-agent: Amazonbot
+Disallow: /
+
+# Mistral AI training crawler
+User-agent: MistralAI-Training
+Disallow: /
+
+# Google control for certain AI uses
 User-agent: Google-Extended
+Disallow: /
+
+# Apple foundation-model training control
+User-agent: Applebot-Extended
 Disallow: /
