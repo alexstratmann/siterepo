@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Writing by Your Name.">
+  <meta name="theme-color" content="#101c2b">
+  <title>Writing — Your Name</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html" aria-label="Your Name, home">
+        Y<span>.</span>
+      </a>
+
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="work.html">Work</a>
+        <a href="about.html">About</a>
+        <a href="writing.html" aria-current="page">Writing</a>
+        <a class="nav-contact" href="mailto:hello@example.com">
+          Get in touch <span aria-hidden="true">↗</span>
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="page-main">
+    <div class="container">
+      <div class="page-heading">
+        <p class="eyebrow">Notes &amp; ideas</p>
+        <h1>Things I’m <span>thinking about.</span></h1>
+        <p class="page-intro">
+          Occasional thoughts on design, development, and making
+          things for the web.
+        </p>
+      </div>
+
+      <div class="filters" role="group" aria-label="Filter articles">
+        <button class="filter-button active" type="button"
+          data-filter="all" aria-pressed="true">
+          All
+        </button>
+        <button class="filter-button" type="button"
+          data-filter="design" aria-pressed="false">
+          Design
+        </button>
+        <button class="filter-button" type="button"
+          data-filter="development" aria-pressed="false">
+          Development
+        </button>
+      </div>
+
+      <div class="post-list">
+        <article class="post" data-category="design">
+          <div class="post-meta">
+            <span>Design</span>
+            <time datetime="2026-01-15">January 15, 2026</time>
+          </div>
+          <div>
+            <h2>
+              <a href="posts/designing-with-intention.html">
+                Designing with intention <span aria-hidden="true">↗</span>
+              </a>
+            </h2>
+            <p>Better work begins with understanding what matters.</p>
+          </div>
+        </article>
+      </div>
+
+      <p class="empty-message" hidden>
+        No articles in this category yet.
+      </p>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>© <span data-year>2026</span> Your Name</span>
+      <a href="mailto:hello@example.com">hello@example.com</a>
+    </div>
+  </footer>
+</body>
+</html>
