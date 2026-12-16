@@ -1,11 +1,11 @@
 :root {
   color-scheme: dark;
-  --bg: #0b0e13;
-  --surface: #11161d;
-  --text: #f3f3ef;
-  --muted: #a2a8ae;
-  --accent: #c7fa74;
-  --border: rgba(255, 255, 255, 0.14);
+  --bg: #101c2b;
+  --surface: #182a3b;
+  --text: #eef5fa;
+  --muted: #a9bbc9;
+  --accent: #8ce0dd;
+  --border: rgba(206, 229, 241, 0.16);
   --container: 1200px;
 }
 
